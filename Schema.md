@@ -43,3 +43,15 @@
 | `description` | text      | not null              |   |   |
 |               |           |                       |   |   |
 |               |           |                       |   |   |
+
+**Shop**
+
+| column name | data type | details               |   |   |
+|-------------|-----------|-----------------------|---|---|
+| `id`        | integer   | not null, primary key |   |   |
+| `game_id`   | integer   | not null              |   |   |
+| `price`     | float     | not null              |   |   |
+|             |           |                       |   |   |
+|             |           |                       |   |   |
+
+belongs to game
