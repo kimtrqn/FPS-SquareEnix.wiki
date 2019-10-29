@@ -1,1 +1,0 @@
-https://github.com/kimtran767/FPS-SquareEnix.wiki.git
