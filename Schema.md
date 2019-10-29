@@ -17,12 +17,12 @@
 | `id`        | integer   | not null, primary key |   |   |
 | `author_id` | integer   | not null, indexed     |   |   |
 | `body`      | text      | not null              |   |   |
-| `post_id    | integer   | not null              |   |   |
+| `news_id    | integer   | not null              |   |   |
 |             |           |                       |   |   |
 
 * belong_to posts
 
-**Posts**
+**News**
 
 | column name | data type | details               |   |   |
 |-------------|-----------|-----------------------|---|---|
