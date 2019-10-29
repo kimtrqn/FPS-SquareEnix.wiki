@@ -18,6 +18,7 @@
 | `body`      | text      | not null              |   |   |
 | `post_id    | integer   | not null              |   |   |
 |             |           |                       |   |   |
+
 * belong_to posts
 
 **Posts**
@@ -28,6 +29,7 @@
 | `body`      | text      | not null              |   |   |
 | `game_id    | integer   | not null              |   |   |
 |             |           |                       |   |   |
+
 * belongs_to game
 
 **Game**
