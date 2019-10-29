@@ -11,6 +11,7 @@
 * author_id references user
 
 **Comment**
+
 | column name | data type | details               |   |   |
 |-------------|-----------|-----------------------|---|---|
 | `id`        | integer   | not null, primary key |   |   |
@@ -22,6 +23,7 @@
 * belong_to posts
 
 **Posts**
+
 | column name | data type | details               |   |   |
 |-------------|-----------|-----------------------|---|---|
 | `id`        | integer   | not null, primary key |   |   |
@@ -33,6 +35,7 @@
 * belongs_to game
 
 **Game**
+
 | column name   | data type | details               |   |   |
 |---------------|-----------|-----------------------|---|---|
 | `id`          | integer   | not null, primary key |   |   |
