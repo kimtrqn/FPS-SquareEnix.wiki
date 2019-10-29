@@ -29,7 +29,7 @@
 | `id`        | integer   | not null, primary key |   |   |
 | `title`     | string    | not null, indexed     |   |   |
 | `body`      | text      | not null              |   |   |
-| `game_id    | integer   | not null              |   |   |
+| `game_id`   | integer   | not null              |   |   |
 |             |           |                       |   |   |
 
 * belongs_to game
