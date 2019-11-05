@@ -1,5 +1,7 @@
 * /
-* *  Home/Main Page
+  *  `Home`
+    * `GameIndex`
+    * `NewsIndex`
 
 * /login
   * `SessionForm`
