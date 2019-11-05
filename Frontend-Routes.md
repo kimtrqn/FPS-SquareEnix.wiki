@@ -1,7 +1,9 @@
 * /
   *  `Home`
      * `GameIndex`
+        * `GameIndexItem`
      * `NewsIndex`
+        * `NewsIndexItem`
 
 * /login
   * `SessionForm`
