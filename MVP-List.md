@@ -14,11 +14,12 @@
 * * Will have game description
 
 5. Search
-* * Search games, news, games in store
+* * Search games, news, games
 
-
+6. Notification 
+* * User can click on notification to see the latest update
 
 BONUS
 
 1. Store
-* * Payment
+* * User can look for games and purchase it
